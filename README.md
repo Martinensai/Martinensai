@@ -60,13 +60,6 @@
 
 ---
 
-## 📈 Statistiques GitHub
-
-![Stats GitHub](https://github-readme-stats.vercel.app/api?username=martinahouetognon&show_icons=true&theme=radical)
-![Langages utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=martinahouetognon&layout=compact&theme=radical)
-
----
-
 ## 🎯 Objectifs actuels
 - Approfondir mes compétences en **Data Engineering (Airflow, Spark, AWS)**  
 - Participer à des **projets open-source** et contribuer à la communauté Data  
